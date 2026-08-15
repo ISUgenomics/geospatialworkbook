@@ -21,6 +21,13 @@ header:
 </span>
 </div><br>
 
+<div style="background: #cff4fc; padding: 15px;">
+<span style="font-weight:800;">NOTE:</span>
+<br><span style="font-style:italic;">
+As of April 6th 2026 <b>OpenDroneMap</b> and <b>WebODM</b> are separate projects, with separate websites. OpenDroneMap can be accessed from <a href="https://www.opendronemap.org/" style="color: #3f5a8a;">https://www.opendronemap.org/</a> and WebODM from <a href="https://webodm.org/" style="color: #3f5a8a;">https://webodm.org/</a>.
+</span>
+</div><br>
+
 
 OpenDroneMap project has gained scale that is accompanied by a growing community: <a href="https://community.opendronemap.org">https://community.opendronemap.org</a>.
 <span style="color: #ff3870; font-weight: 600;">Do not hesitate to <u>actively join</u> both when you have questions or developed solutions that enrich the <u>user community</u>.</span>
@@ -31,7 +38,9 @@ OpenDroneMap project has gained scale that is accompanied by a growing community
 **OpenDroneMap** is not a single software but rather a modular package that combines individual components which can be assembled in various configurations to meet the needs of a wide range of users and their computing setups.
 
 ![ODM modules](../assets/images/odm_modules.png)<br>
-**Figure 1.** OpenDroneMap project includes several modules: **ODM** is the core of software that can be run directly from the command line; **NodeODM** is a communication channel between components; **ClusterODM** allows management of multiple ODM nodes; **WebODM** is a web-based graphical user interface; **CloudODM** faciliotates in-cloud computations; **pyODM** enables incorporation of ODM into the customized  applications.
+**Figure 1.** OpenDroneMap project includes several modules: **ODM** is the core of software that can be run directly from the command line; **NodeODM** is a communication channel between components; **ClusterODM** allows management of multiple ODM nodes; **CloudODM** faciliotates in-cloud computations; **pyODM** enables incorporation of ODM into the customized  applications.
+
+**WebODM** is a web-based graphical user interface that has its own set of modules, called **ODX**, **NodeODX**, **ClusterODX**, **CloudODX** and **PyODX**.
 
 
 ## ODM
@@ -42,8 +51,8 @@ To learn how to run **ODM from the command line**, and specifically on HPC infra
 
 ## WebODM
 
-The **[WebODM](https://www.opendronemap.org/webodm/)** is a **web-based graphical user interface** (GUI) for the OpenDroneMap software. In the back-end, it employs by default a single NodeODM to facilitate communication with a built-in ODM core. It generates an identical set of outputs to ODM on the command line, but it also **automatically creates web tiles**, so it is possible to **visualize the results** directly in the graphical interface. Other features include project management and the ability to **reopen and/or restart tasks**. There is also a built-in tool for **creating grand control points**.<br>
-In general, after start the GUI is available on localhost (port 8000) in a web browser directly on the machine on which WebODM is running. That's why it's a perfect solution **when working on a local machine**. WebODM can also be available **remotely on HPC infrastructure through the OpenOn Demand service**. Depending on the admins' configuration, it will probably have more processing nodes (multiple NodeODM instances) added, which will increase computing performance. *Adding more processing nodes enables to run of many jobs in parallel.*
+The **[WebODM](https://webodm.org)** is a **web-based graphical user interface** (GUI). In the back-end, it employs by default a single NodeODX to facilitate communication with a built-in ODX core. It generates an identical set of outputs to ODX on the command line, but it also **automatically creates web tiles**, so it is possible to **visualize the results** directly in the graphical interface. Other features include project management and the ability to **reopen and/or restart tasks**. There is also a built-in tool for **creating ground control points**.<br>
+In general, after start the GUI is available on localhost (port 8000) in a web browser directly on the machine on which WebODM is running. That's why it's a perfect solution **when working on a local machine**. WebODM can also be available **remotely on HPC infrastructure through the OpenOn Demand service**. Depending on the admins' configuration, it will probably have more processing nodes (multiple NodeODX instances) added, which will increase computing performance. *Adding more processing nodes enables to run of many jobs in parallel.*
 
 To learn how to run **graphical interface of the WebODM** on your local machine or remotely using Open OnDemand service on HPC infrastructure (such as SCINet clusters), go to the hands-on tutorial: [WebODM: web-based graphical interface](https://geospatial.101workbook.org/IntroPhotogrammetry/OpenDroneMap/01-WebODM).
 
@@ -271,7 +280,6 @@ exiftool -GPSLatitude -GPSLongitude -GPSAltitude -GPSLatitudeRef -GPSLongitudeRe
 
 
 Now that you have a complete imagery in the ODM-supported format (JPG/JPEG/TIFF) and all of them are properly geotagged, you can take one of the following **hands-on tutorials to perform your geospatial analysis using OpenDroneMap** software:
-* [WebODM: web-based graphical user interface](01-WebODM)
 * [Command-line ODM modules](02-ODM-modules)
 
 ___
