@@ -20,7 +20,7 @@ The point is that you can **directly use the ODM module on the command line** in
 <span style="color: #ff3870;font-weight: 500;">
 The complete workflow includes photo alignment and generation of the dense point cloud (DPC), elevation models (DSMs & DTMs), textured 3D meshes, and orthomosaics (georeferenced & orthorectified).
 </span>
-<b>Note that in this approach there is NO support to create web tiles</b>. So, the results can not be directly opened in the complementary WebODM graphical interface. But, the files can be still visualized in external software that supports the given format.
+<b>Note that in this approach there is NO support to create web tiles</b>. But, the files can be still visualized in external software that supports the given format.
 
 # Run ODM in the command line <br><i>using Atlas cluster of the SCINet HPC</i>
 
